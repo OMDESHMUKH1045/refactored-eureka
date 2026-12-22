@@ -53,3 +53,7 @@ The easiest way to deploy this Next.js app is to use the [Vercel Platform](https
 ### Vercel Configuration
 
 No special configuration is needed for Vercel. The `vercel.json` file is not required as Vercel automatically configures Next.js projects.
+
+## License
+
+The original source code is licensed under the [MIT License](LICENSE). Third-party assets, logos and trademarks are excluded.
