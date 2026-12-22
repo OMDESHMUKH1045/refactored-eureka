@@ -1,58 +1,42 @@
+# Sandhya Gruhudyog
 
-# Sandhya Gruhudyog - MVP Website
+[![License: MIT](https://img.shields.io/badge/License-MIT-238636)](LICENSE) ![Next.js 16](https://img.shields.io/badge/Next.js%2016-245997) ![React 19](https://img.shields.io/badge/React%2019-563d86) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-116466) ![MVP](https://img.shields.io/badge/MVP-454b55)
 
-This is the MVP website for Sandhya Gruhudyog, a home-based business selling authentic Maharashtrian snacks and sweets. The website is built with Next.js and Tailwind CSS, and is designed to be deployed on Vercel.
+[Getting started](#getting-started) · [Project files](#project-files) · [Deployment on Vercel](#deployment-on-vercel)
 
-## Tech Stack
+A storefront prototype for a Maharashtrian snacks and sweets business. Browse the catalog, open a product page and add items to a cart stored in the browser.
 
-*   **Framework:** [Next.js](https://nextjs.org/) (App Router)
-*   **Styling:** [Tailwind CSS](https://tailwindcss.com/)
-*   **Font:** [Quicksand](https://fonts.google.com/specimen/Quicksand) (from Google Fonts)
-*   **Deployment:** [Vercel](https://vercel.com/)
+## Getting started
 
-## Getting Started
+Use Git, Node.js 22 LTS and npm.
 
-To get a local copy up and running, follow these simple steps.
+```bash
+git clone https://github.com/OMDESHMUKH1045/refactored-eureka.git
+cd refactored-eureka
+npm ci
+npm run dev
+```
 
-### Prerequisites
+Open [localhost:3000](http://localhost:3000). To check the production build, stop the dev server and run
 
-*   [Node.js](https://nodejs.org/) (v18.x or later)
-*   [npm](https://www.npmjs.com/)
+```bash
+npm run lint
+npm run build
+npm start
+```
 
-### Installation
+## Project files
 
-1.  Clone the repo
-    ```sh
-    git clone https://github.com/your-username/sandhya-gruhudyog-site.git
-    ```
-2.  Install NPM packages
-    ```sh
-    npm install
-    ```
-3.  Run the development server
-    ```sh
-    npm run dev
-    ```
-4.  Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Change | File |
+| --- | --- |
+| Product catalog | [products.js](src/data/products.js) |
+| Site copy | [content.js](src/data/content.js) |
+| Cart state | [CartContext.js](src/context/CartContext.js) |
+| Routes and pages | [App Router](src/app) |
 
 ## Deployment on Vercel
 
-The easiest way to deploy this Next.js app is to use the [Vercel Platform](https://vercel.com/).
-
-### Steps to Deploy
-
-1.  **Push your code to a Git repository** (e.g., GitHub, GitLab, Bitbucket).
-2.  **Import your project into Vercel.**
-    *   Go to your Vercel dashboard and click "Add New... > Project".
-    *   Select your Git repository.
-    *   Vercel will automatically detect that you're using Next.js and configure the build settings for you.
-3.  **Deploy.**
-    *   Click the "Deploy" button.
-    *   Your website will be deployed to a `.vercel.app` URL.
-
-### Vercel Configuration
-
-No special configuration is needed for Vercel. The `vercel.json` file is not required as Vercel automatically configures Next.js projects.
+Import this repository into Vercel, select the Next.js preset and use the repository root as the project directory. Check the catalog and cart in the preview before publishing.
 
 ## License
 
